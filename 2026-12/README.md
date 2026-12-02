@@ -7,3 +7,4 @@
 | 1 | [HOSTLAMPS](https://www.codechef.com/START267C/problems/HOSTLAMPS) | C++​ | [HOSTLAMPS.cpp](./HOSTLAMPS.cpp) |
 | 2 | [STRONGPWD](https://www.codechef.com/START267C/problems/STRONGPWD) | C++​ | [STRONGPWD.cpp](./STRONGPWD.cpp) |
 | 3 | [DOMSWAP](https://www.codechef.com/START267C/problems/DOMSWAP) | C++​ | [DOMSWAP.cpp](./DOMSWAP.cpp) |
+| 4 | [PHOTOSHT](https://www.codechef.com/START267C/problems/PHOTOSHT) | C++​ | [PHOTOSHT.cpp](./PHOTOSHT.cpp) |
