@@ -5,3 +5,4 @@
 | # | Problem | Language | Solution |
 |---|---------|----------|----------|
 | 1 | [HOSTLAMPS](https://www.codechef.com/START267C/problems/HOSTLAMPS) | C++​ | [HOSTLAMPS.cpp](./HOSTLAMPS.cpp) |
+| 2 | [STRONGPWD](https://www.codechef.com/START267C/problems/STRONGPWD) | C++​ | [STRONGPWD.cpp](./STRONGPWD.cpp) |
