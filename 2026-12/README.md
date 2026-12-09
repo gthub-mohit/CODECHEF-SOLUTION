@@ -11,3 +11,4 @@
 | 5 | [MUSEUMTICKET](https://www.codechef.com/START268C/problems/MUSEUMTICKET) | C++​ | [MUSEUMTICKET.cpp](./MUSEUMTICKET.cpp) |
 | 6 | [MARBLECOLL](https://www.codechef.com/START268C/problems/MARBLECOLL) | C++​ | [MARBLECOLL.cpp](./MARBLECOLL.cpp) |
 | 7 | [MARBLECOLL](https://www.codechef.com/START268C/problems/MARBLECOLL) | C++​ | [MARBLECOLL.cpp](./MARBLECOLL.cpp) |
+| 8 | [CAKEQUEUE](https://www.codechef.com/START268C/problems/CAKEQUEUE) | C++​ | [CAKEQUEUE.cpp](./CAKEQUEUE.cpp) |
