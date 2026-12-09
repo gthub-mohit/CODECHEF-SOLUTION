@@ -8,6 +8,7 @@
  ╚═══════════════════════════════════════════════════════════════════════╝
  */
 
+
 #include<bits/stdc++.h>
 using namespace std;
 int main(){
@@ -16,17 +17,22 @@ int main(){
     while(i--){
         int n;
         cin>>n;
-        int arr[n],mini=101,sum=0;
+        int arr[n];
+        int mini=101,pos=0;
         for(int k=0;k<n;k++){
             cin>>arr[k];
-            mini=min(mini,arr[k]);
+            if(arr[k]<mini){
+                mini=arr[k];
+                pos=k;
+            }
         }
-        int count=mini;
+        int sum=mini;
         for(int k=0;k<n;k++){
-            if(arr[k]!=mini)
-                count+=min(arr[k],2*mini);
+            if(k!=pos){
+                sum+=min(arr[k],2*mini);
+            }
         }
-        cout<<count<<endl;
+        cout<<sum<<endl;
     }
     return 0;
 }
