@@ -16,20 +16,14 @@ int main(){
     while(i--){
         int n;
         cin>>n;
-        long long arr[n];
-        int vis[n]={0};
-        for(int k=0;k<n;k++)cin>>arr[k];
+        pair<long long,int> arr[n];
         for(int k=0;k<n;k++){
-            long long mini=LLONG_MAX;
-            int pos=-1;
-            for(int z=0;z<n;z++){
-                if(vis[z]==0 && arr[z]<mini){
-                    mini=arr[z];
-                    pos=z;
-                }
-            }
-            cout<<pos+1<<" ";
-            vis[pos]=1;
+            cin>>arr[k].first;
+            arr[k].second=k+1;
+        }
+        sort(arr,arr+n);
+        for(int k=0;k<n;k++){
+            cout<<arr[k].second<<" ";
         }
         cout<<endl;
     }
