@@ -10,3 +10,4 @@
 | 4 | [PHOTOSHT](https://www.codechef.com/START267C/problems/PHOTOSHT) | C++​ | [PHOTOSHT.cpp](./PHOTOSHT.cpp) |
 | 5 | [MUSEUMTICKET](https://www.codechef.com/START268C/problems/MUSEUMTICKET) | C++​ | [MUSEUMTICKET.cpp](./MUSEUMTICKET.cpp) |
 | 6 | [MARBLECOLL](https://www.codechef.com/START268C/problems/MARBLECOLL) | C++​ | [MARBLECOLL.cpp](./MARBLECOLL.cpp) |
+| 7 | [MARBLECOLL](https://www.codechef.com/START268C/problems/MARBLECOLL) | C++​ | [MARBLECOLL.cpp](./MARBLECOLL.cpp) |
