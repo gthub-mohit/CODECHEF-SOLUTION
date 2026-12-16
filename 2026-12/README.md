@@ -19,3 +19,4 @@
 | 13 | [WHIPLASH](https://www.codechef.com/START269C/problems/WHIPLASH) | C++​ | [WHIPLASH.cpp](./WHIPLASH.cpp) |
 | 14 | [WHIPLASH](https://www.codechef.com/START269C/problems/WHIPLASH) | C++​ | [WHIPLASH.cpp](./WHIPLASH.cpp) |
 | 15 | [WHIPLASH](https://www.codechef.com/START269C/problems/WHIPLASH) | C++​ | [WHIPLASH.cpp](./WHIPLASH.cpp) |
+| 16 | [WHIPLASH](https://www.codechef.com/START269C/problems/WHIPLASH) | C++​ | [WHIPLASH.cpp](./WHIPLASH.cpp) |
