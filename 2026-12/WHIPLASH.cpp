@@ -16,14 +16,14 @@ int main(){
     while(i--){
         int n,s;
         cin>>n>>s;
-        vector<int> d(n);
-        vector<int> a(n);
+        vector<long long> d(n);
+        vector<long long> a(n);
         for(int k=0;k<n;k++)cin>>d[k];
         for(int k=0;k<n;k++)cin>>a[k];
-        int fast=0,prev=0;
+        long long fast=0,prev=0;
         int flag=0;
         for(int k=0;k<n;k++){
-            int req=max(0,(a[k]-d[k]+1)/2);
+            long long req=max(0LL,(a[k]-d[k]+1)/2);
             if(req>fast+d[k]-prev){
                 flag=1;
                 break;
