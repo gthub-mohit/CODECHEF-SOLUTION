@@ -8,13 +8,11 @@
  ╚═══════════════════════════════════════════════════════════════════════╝
  */
 
-#include<bits/stdc++.h>
-using namespace std;
 int main(){
     int i;
     cin>>i;
     while(i--){
-        int n,s;
+        long long n,s;
         cin>>n>>s;
         vector<long long> d(n);
         vector<long long> a(n);
