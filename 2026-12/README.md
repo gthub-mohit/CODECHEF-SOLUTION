@@ -16,3 +16,4 @@
 | 10 | [EXPLOSIVES](https://www.codechef.com/START268C/problems/EXPLOSIVES) | C++​ | [EXPLOSIVES.cpp](./EXPLOSIVES.cpp) |
 | 11 | [COMEBACKS](https://www.codechef.com/START269C/problems/COMEBACKS) | C++​ | [COMEBACKS.cpp](./COMEBACKS.cpp) |
 | 12 | [BADGEMAX](https://www.codechef.com/START269C/problems/BADGEMAX) | C++​ | [BADGEMAX.cpp](./BADGEMAX.cpp) |
+| 13 | [WHIPLASH](https://www.codechef.com/START269C/problems/WHIPLASH) | C++​ | [WHIPLASH.cpp](./WHIPLASH.cpp) |
