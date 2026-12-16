@@ -18,3 +18,4 @@
 | 12 | [BADGEMAX](https://www.codechef.com/START269C/problems/BADGEMAX) | C++​ | [BADGEMAX.cpp](./BADGEMAX.cpp) |
 | 13 | [WHIPLASH](https://www.codechef.com/START269C/problems/WHIPLASH) | C++​ | [WHIPLASH.cpp](./WHIPLASH.cpp) |
 | 14 | [WHIPLASH](https://www.codechef.com/START269C/problems/WHIPLASH) | C++​ | [WHIPLASH.cpp](./WHIPLASH.cpp) |
+| 15 | [WHIPLASH](https://www.codechef.com/START269C/problems/WHIPLASH) | C++​ | [WHIPLASH.cpp](./WHIPLASH.cpp) |
