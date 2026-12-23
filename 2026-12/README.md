@@ -26,3 +26,4 @@
 | 20 | [SUMOFDIST](https://www.codechef.com/START270C/problems/SUMOFDIST) | C++​ | [SUMOFDIST.cpp](./SUMOFDIST.cpp) |
 | 21 | [BROKENKEYS](https://www.codechef.com/START270C/problems/BROKENKEYS) | C++​ | [BROKENKEYS.cpp](./BROKENKEYS.cpp) |
 | 22 | [ERASEBLOCKS](https://www.codechef.com/START270C/problems/ERASEBLOCKS) | C++​ | [ERASEBLOCKS.cpp](./ERASEBLOCKS.cpp) |
+| 23 | [CARDREINS](https://www.codechef.com/START270C/problems/CARDREINS) | C++​ | [CARDREINS.cpp](./CARDREINS.cpp) |
