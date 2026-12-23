@@ -23,3 +23,4 @@
 | 17 | [WHIPLASH](https://www.codechef.com/START269C/problems/WHIPLASH) | C++​ | [WHIPLASH.cpp](./WHIPLASH.cpp) |
 | 18 | [FIGHTLIST](https://www.codechef.com/START269C/problems/FIGHTLIST) | C++​ | [FIGHTLIST.cpp](./FIGHTLIST.cpp) |
 | 19 | [SHOOTSTREAK](https://www.codechef.com/START270C/problems/SHOOTSTREAK) | C++​ | [SHOOTSTREAK.cpp](./SHOOTSTREAK.cpp) |
+| 20 | [SUMOFDIST](https://www.codechef.com/START270C/problems/SUMOFDIST) | C++​ | [SUMOFDIST.cpp](./SUMOFDIST.cpp) |
