@@ -29,3 +29,4 @@
 | 23 | [CARDREINS](https://www.codechef.com/START270C/problems/CARDREINS) | C++​ | [CARDREINS.cpp](./CARDREINS.cpp) |
 | 24 | [CARDREINS](https://www.codechef.com/START270C/problems/CARDREINS) | C++​ | [CARDREINS.cpp](./CARDREINS.cpp) |
 | 25 | [CARDREINS](https://www.codechef.com/START270C/problems/CARDREINS) | C++​ | [CARDREINS.cpp](./CARDREINS.cpp) |
+| 26 | [CARDREINS](https://www.codechef.com/START270C/problems/CARDREINS) | C++​ | [CARDREINS.cpp](./CARDREINS.cpp) |
