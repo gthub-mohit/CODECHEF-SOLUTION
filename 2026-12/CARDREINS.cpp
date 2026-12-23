@@ -8,17 +8,13 @@
  ╚═══════════════════════════════════════════════════════════════════════╝
  */
 
-        if(n<=18 && k>(1<<(n-1))-1){
-            cout<<-1<<endl;
-            continue;
-        }
-        int m=min(n,18);
+        int m=min(n,19);
         int arr[20];
         for(int j=1;j<=m;j++){
             arr[j]=j;
         }
         for(int j=0;j<k;j++){
-            for(int t=2;t<=m;t++){
+            for(int t=m;t>=2;t--){
                 if(arr[t]==t){
                     int v=arr[t];
                     for(int s=t;s>1;s--){
@@ -36,3 +32,6 @@
             cout<<j<<" ";
         }
         cout<<endl;
+    }
+    return 0;
+}
