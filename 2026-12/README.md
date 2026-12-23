@@ -25,3 +25,4 @@
 | 19 | [SHOOTSTREAK](https://www.codechef.com/START270C/problems/SHOOTSTREAK) | C++​ | [SHOOTSTREAK.cpp](./SHOOTSTREAK.cpp) |
 | 20 | [SUMOFDIST](https://www.codechef.com/START270C/problems/SUMOFDIST) | C++​ | [SUMOFDIST.cpp](./SUMOFDIST.cpp) |
 | 21 | [BROKENKEYS](https://www.codechef.com/START270C/problems/BROKENKEYS) | C++​ | [BROKENKEYS.cpp](./BROKENKEYS.cpp) |
+| 22 | [ERASEBLOCKS](https://www.codechef.com/START270C/problems/ERASEBLOCKS) | C++​ | [ERASEBLOCKS.cpp](./ERASEBLOCKS.cpp) |
