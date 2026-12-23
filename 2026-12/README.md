@@ -28,3 +28,4 @@
 | 22 | [ERASEBLOCKS](https://www.codechef.com/START270C/problems/ERASEBLOCKS) | C++​ | [ERASEBLOCKS.cpp](./ERASEBLOCKS.cpp) |
 | 23 | [CARDREINS](https://www.codechef.com/START270C/problems/CARDREINS) | C++​ | [CARDREINS.cpp](./CARDREINS.cpp) |
 | 24 | [CARDREINS](https://www.codechef.com/START270C/problems/CARDREINS) | C++​ | [CARDREINS.cpp](./CARDREINS.cpp) |
+| 25 | [CARDREINS](https://www.codechef.com/START270C/problems/CARDREINS) | C++​ | [CARDREINS.cpp](./CARDREINS.cpp) |
