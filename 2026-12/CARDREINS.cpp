@@ -14,7 +14,7 @@
             arr[j]=j;
         }
         for(int j=0;j<k;j++){
-            for(int t=m;t>=2;t--){
+            for(int t=2;t<=m;t++){
                 if(arr[t]==t){
                     int v=arr[t];
                     for(int s=t;s>1;s--){
