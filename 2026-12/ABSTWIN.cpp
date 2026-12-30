@@ -16,7 +16,7 @@ int main(){
     while(i--){
         int n;
         cin>>n;
-        vector<int> arr(n)
+        vector<int> arr(n);
         vector<int> cnt(n+1,0);
         for(int k=0;k<n;k++){
             cin>>arr[k];
