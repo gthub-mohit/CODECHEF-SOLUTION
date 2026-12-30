@@ -34,3 +34,4 @@
 | 28 | [BONUSQ](https://www.codechef.com/START271C/problems/BONUSQ) | C++​ | [BONUSQ.cpp](./BONUSQ.cpp) |
 | 29 | [ABSTWIN](https://www.codechef.com/START271C/problems/ABSTWIN) | C++​ | [ABSTWIN.cpp](./ABSTWIN.cpp) |
 | 30 | [ABSTWIN](https://www.codechef.com/START271C/problems/ABSTWIN) | C++​ | [ABSTWIN.cpp](./ABSTWIN.cpp) |
+| 31 | [ABSTWIN](https://www.codechef.com/START271C/problems/ABSTWIN) | C++​ | [ABSTWIN.cpp](./ABSTWIN.cpp) |
