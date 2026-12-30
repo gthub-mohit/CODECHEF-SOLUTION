@@ -32,3 +32,4 @@
 | 26 | [CARDREINS](https://www.codechef.com/START270C/problems/CARDREINS) | C++​ | [CARDREINS.cpp](./CARDREINS.cpp) |
 | 27 | [DBLSCAN](https://www.codechef.com/START271C/problems/DBLSCAN) | C++​ | [DBLSCAN.cpp](./DBLSCAN.cpp) |
 | 28 | [BONUSQ](https://www.codechef.com/START271C/problems/BONUSQ) | C++​ | [BONUSQ.cpp](./BONUSQ.cpp) |
+| 29 | [ABSTWIN](https://www.codechef.com/START271C/problems/ABSTWIN) | C++​ | [ABSTWIN.cpp](./ABSTWIN.cpp) |
