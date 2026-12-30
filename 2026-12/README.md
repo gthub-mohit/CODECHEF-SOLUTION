@@ -35,3 +35,4 @@
 | 29 | [ABSTWIN](https://www.codechef.com/START271C/problems/ABSTWIN) | C++​ | [ABSTWIN.cpp](./ABSTWIN.cpp) |
 | 30 | [ABSTWIN](https://www.codechef.com/START271C/problems/ABSTWIN) | C++​ | [ABSTWIN.cpp](./ABSTWIN.cpp) |
 | 31 | [ABSTWIN](https://www.codechef.com/START271C/problems/ABSTWIN) | C++​ | [ABSTWIN.cpp](./ABSTWIN.cpp) |
+| 32 | [EXTRSUMS](https://www.codechef.com/START271C/problems/EXTRSUMS) | C++​ | [EXTRSUMS.cpp](./EXTRSUMS.cpp) |
